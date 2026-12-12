@@ -1,6 +1,6 @@
 # Hi, I'm Abdallah Gamil
 
-I'm a Flutter and Electron developer from Egypt. I started learning Flutter a year ago through a course at Emit, and since then I've been building real applications, moving from simple user interfaces to complete systems with local storage, offline-first data, licensing, and automatic updates.
+I'm a Flutter and Electron developer from Egypt. I started learning Flutter a year ago through a course at Amit, and since then I've been building real applications, moving from simple user interfaces to complete systems with local storage, offline-first data, licensing, and automatic updates.
 
 ## My Journey
 
