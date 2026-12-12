@@ -33,8 +33,8 @@ to clean mobile apps with offline-first data.
 
 | Project | What it does | Tech |
 | :--- | :--- | :--- |
-| [**Pharmacy App**](https://github.com/workabdallah400-ai/pharmacy-app-development) | The Flutter version of the pharmacy system, built for Windows with offline-first data handling and a full medicine catalog | Flutter · Dart · SQLite |
-| [**Notes App**](https://github.com/workabdallah400-ai/Note-app) | A clean notes app with add, edit, delete, search, and on-device storage | Flutter · Provider |
+| [**Pharmacy App**](https://github.com/workabdallah400/pharmacy-app-development) | The Flutter version of the pharmacy system, built for Windows with offline-first data handling and a full medicine catalog | Flutter · Dart · SQLite |
+| [**Notes App**](https://github.com/workabdallah400/Note-app) | A clean notes app with add, edit, delete, search, and on-device storage | Flutter · Provider |
 
 ---
 
@@ -52,9 +52,9 @@ to clean mobile apps with offline-first data.
 
 <div align="center">
 
-![Abdallah's GitHub stats](https://github-readme-stats.vercel.app/api?username=workabdallah400-ai&show_icons=true&theme=tokyonight&hide_border=true)
+![Abdallah's GitHub stats](https://github-readme-stats.vercel.app/api?username=workabdallah400&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=workabdallah400-ai&layout=compact&theme=tokyonight&hide_border=true&hide=HTML,CSS&exclude_repo=pharmacy-pos-updates,ai-pulse-data,report-writing-exam)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=workabdallah400&layout=compact&theme=tokyonight&hide_border=true&hide=HTML,CSS&exclude_repo=pharmacy-pos-updates,ai-pulse-data,report-writing-exam)
 
 </div>
 
