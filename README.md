@@ -54,7 +54,7 @@ to clean mobile apps with offline-first data.
 
 ![Abdallah's GitHub stats](https://github-readme-stats.vercel.app/api?username=workabdallah400-ai&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=workabdallah400-ai&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=workabdallah400-ai&layout=compact&theme=tokyonight&hide_border=true&hide=JavaScript,HTML,CSS&exclude_repo=pharmacy-pos-updates,ai-pulse-data,report-writing-exam)
 
 </div>
 
